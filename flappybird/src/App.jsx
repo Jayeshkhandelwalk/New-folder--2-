@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import { DrawBird } from './components/bird'
 import './App.css'
 
