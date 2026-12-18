@@ -10,7 +10,7 @@ let movement={
     dy:2
   };
 function gravity(){
-    console.log(movement.y)
+    
     movement.y+=movement.dy;
     window.requestAnimationFrame(gravity)
 }
